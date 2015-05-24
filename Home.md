@@ -51,3 +51,7 @@ Herbivore
 * 82 chromosomes
 * 84 chromosomes (black rhinoceros)
 
+## Genome
+
+* [Southern white rhinoceros](http://www.ncbi.nlm.nih.gov/bioproject/74583)
+* [Black rhinoceros](http://dx.doi.org/10.1007/s10592-014-0632-x)
